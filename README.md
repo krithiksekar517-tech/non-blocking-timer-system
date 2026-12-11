@@ -26,6 +26,11 @@ Jumper wires
 
 USB cable.
 
+Project Demonstration :
+
+I have also included a  video showing the project working on the actual Arduino board.
+Here is the link (https://drive.google.com/file/d/1OqMgGCFno0hCRB8k7zNxe7E4DO-KNnGE/view?usp=sharing)
+
 What I Learned :
 
 Through this project, I learned how millis() works and how to manage multiple tasks at different time intervals. I also understood why non-blocking code is useful when working with embedded systems.
